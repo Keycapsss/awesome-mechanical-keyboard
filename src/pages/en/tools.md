@@ -19,6 +19,7 @@ layout: ../../layouts/MarkdownLayout.astro
 - [Parametric Mechanical Keycap Library](https://github.com/rsheldiii/KeyV2) - Is a keycap and keyset construction library for mechanical keyboards, written in openSCAD.
 - [Plate & Case Builder](http://builder.swillkb.com) - Keyboard top plate CAD files generator, for keyboard-layout-editor generated layouts
 - [qmkJsonConverter](https://github.com/jhelvy/qmkJsonConverter) - converts the .json file exported from the [QMK configurator](https://config.qmk.fm/) into the code for the keymap.c file in your QMK settings.
+- [SmilePCB](https://smile.limited/) - Generates routed two-layer KiCad PCBs and matching QMK firmware from KLE layouts for STM32F072 keyboards. [GitHub](https://github.com/joxerx/smilepcb)
 - [splitKbCompare](https://jhelvy.shinyapps.io/splitkbcompare/) - an interactive tool for comparing layouts of different split mechanical keyboards [Github page](https://github.com/jhelvy/splitKbCompare).
 - [Snakeskin](https://github.com/BlueDrink9/keeb_snakeskin) - Generate a printable case and travel case for split keyboard PCBs or other custom PCBs.
 - [Svg2Shenzhen](https://github.com/badgeek/svg2shenzhen) - Inkscape extension for exporting drawing into Kicad PCB.
